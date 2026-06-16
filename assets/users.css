@@ -1,0 +1,151 @@
+.users-management-page{width:100%;max-width:1400px;margin:auto}
+.users-management-header{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:14px}
+.users-management-header p{color:#64748b;font-size:12px}
+.users-management-header h2{font-size:26px;font-weight:900;letter-spacing:-.035em}
+.users-management-header span{font-size:14px;color:#475569}
+.users-management-header button,.open-user-create{border:1px solid #e2e8f0;border-radius:9px;padding:10px 14px;background:#071b38;color:#fff;font-size:12px;font-weight:800;transition:transform .2s ease,box-shadow .2s ease}
+.users-management-header button:hover,.open-user-create:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgb(15 23 42 /.12)}
+
+.user-management-alert{display:flex;align-items:center;gap:8px;border-radius:10px;padding:12px 14px;margin-bottom:12px;font-size:12px;font-weight:700}
+.user-management-alert.success{color:#15803d;background:#dcfce7;border:1px solid #bbf7d0}
+.user-management-alert.error{color:#b91c1c;background:#fee2e2;border:1px solid #fecaca}
+
+.user-management-kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:14px}
+.user-management-kpi{display:flex;align-items:center;gap:13px;border:1px solid #e2e8f0;border-radius:12px;padding:14px;background:#fff;box-shadow:0 2px 8px rgb(15 23 42 /.05);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.user-management-kpi:hover{transform:translateY(-2px);border-color:#fed7aa;box-shadow:0 12px 28px rgb(15 23 42 /.09)}
+.user-management-kpi i{display:grid;width:44px;height:44px;flex:none;place-items:center;border-radius:50%;font-style:normal;font-weight:900;font-size:16px}
+.user-management-kpi.blue i{color:#3b82f6;background:#e8f1ff}
+.user-management-kpi.green i{color:#16a34a;background:#e4f7e9}
+.user-management-kpi.amber i{color:#f59e0b;background:#fff3d6}
+.user-management-kpi.purple i{color:#7c3aed;background:#f0eaff}
+.user-management-kpi.red i{color:#ef4444;background:#fee2e2}
+.user-management-kpi small{display:block;color:#64748b;font-size:11px}
+.user-management-kpi b{display:block;font-size:22px;font-weight:900}
+.user-management-kpi span{display:block;font-size:10px;color:#94a3b8}
+
+.user-management-filter{display:flex;align-items:center;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.user-management-filter form{display:flex;align-items:center;gap:8px;flex-wrap:wrap;width:100%}
+.user-management-filter label{display:flex;align-items:center;gap:6px;flex:1;min-width:200px;border:1px solid #e2e8f0;border-radius:8px;padding:6px 8px 6px 10px;background:#f8fafc;transition:border-color .2s ease,box-shadow .2s ease}
+.user-management-filter label:focus-within{border-color:#94a3b8;box-shadow:0 0 0 3px rgb(148 163 184 /.12)}
+.user-management-filter label span{color:#94a3b8;font-size:13px}
+.user-management-filter label input{flex:1;border:0;background:transparent;font-size:12px;outline:none}
+.user-management-filter select{border:1px solid #e2e8f0;border-radius:7px;padding:8px 10px;background:#fff;font-size:11px;font-weight:700;outline:none;transition:border-color .2s ease}
+.user-management-filter select:focus{border-color:#fb923c}
+.user-management-filter button{border-radius:8px;padding:8px 14px;color:#fff;background:#071b38;font-size:11px;font-weight:800;transition:transform .2s ease}
+.user-management-filter button:hover{transform:translateY(-1px)}
+.user-management-filter a{border:1px solid #e2e8f0;border-radius:8px;padding:8px 12px;color:#475569;font-size:11px;font-weight:700;background:#fff}
+
+.user-management-table{border:1px solid #e2e8f0;border-radius:12px;background:#fff;overflow:hidden}
+.user-management-table .data-table-scroll{overflow-x:auto}
+.user-management-table table{width:100%;border-collapse:collapse;font-size:12px}
+.user-management-table th{text-align:left;padding:10px 12px;color:#64748b;font-size:11px;font-weight:700;border-bottom:1px solid #eef2f7;background:#f8fafc;white-space:nowrap}
+.user-management-table td{padding:10px 12px;border-bottom:1px solid #f1f5f9;white-space:nowrap}
+.user-management-table tbody tr{transition:background .2s ease,transform .2s ease}
+.user-management-table tbody tr:hover{background:#fff7ed;box-shadow:inset 3px 0 #f97316;transform:translateX(2px)}
+
+.user-management-person{display:flex;align-items:center;gap:10px}
+.user-management-person>i{display:grid;width:36px;height:36px;flex:none;place-items:center;border-radius:50%;color:#fff;background:#f97316;font-style:normal;font-weight:900;font-size:13px}
+.user-management-person span{display:block}
+.user-management-person b{display:block;font-size:13px;font-weight:800}
+.user-management-person small{display:block;font-size:10px;color:#64748b}
+
+.user-role-badge{display:inline-flex;border-radius:6px;padding:3px 8px;font-size:10px;font-weight:800;text-transform:uppercase}
+.role-superadmin{color:#ef4444;background:#fee2e2}
+.role-admin{color:#2563eb;background:#e8f1ff}
+.role-moderator{color:#7c3aed;background:#f0eaff}
+.role-user{color:#f59e0b;background:#fff3d6}
+
+.user-status-badge{display:inline-flex;border-radius:6px;padding:3px 8px;font-size:10px;font-weight:800}
+.user-status-badge.active{color:#15803d;background:#dcfce7}
+.user-status-badge.inactive{color:#64748b;background:#f1f5f9}
+
+.user-table-subcopy{display:block;font-size:9px;color:#94a3b8}
+
+.user-action-buttons{display:flex;gap:6px}
+.user-action-buttons button{border:1px solid #e2e8f0;border-radius:7px;padding:5px 10px;font-size:10px;font-weight:800;cursor:pointer;transition:all .2s ease}
+.user-edit-button{color:#071b38;background:#fff}
+.user-edit-button:hover{background:#f8fafc;border-color:#94a3b8}
+.user-delete-button{color:#ef4444;background:#fff}
+.user-delete-button:hover{background:#fee2e2;border-color:#fecaca}
+.user-action-disabled{color:#94a3b8}
+
+.user-edit-row td{padding:0!important;border:0!important}
+.user-form-modal{border:1px solid #e2e8f0;border-radius:12px;background:#fff;overflow:hidden;animation:appModalIn .25s ease both}
+
+.user-form-shell{max-width:800px}
+.user-form-header{display:flex;align-items:center;justify-content:space-between;padding:14px;border-bottom:1px solid #eef2f7}
+.user-form-header p{font-size:11px;color:#64748b}
+.user-form-header h3{font-size:18px;font-weight:900}
+.user-form-header span{font-size:12px;color:#475569}
+.user-form-header button{border:1px solid #e2e8f0;border-radius:7px;padding:6px 12px;font-size:11px;font-weight:700;cursor:pointer}
+.user-form-layout{display:grid;grid-template-columns:1fr 220px;gap:0}
+.user-form-main{padding:16px}
+.user-form-main section{margin-bottom:14px}
+.user-form-main h4{font-size:13px;font-weight:900;margin-bottom:8px;color:#0f172a}
+.user-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.user-form-grid label{display:grid;gap:4px;font-size:11px;font-weight:700;color:#475569}
+.user-form-grid label b{color:#ef4444;font-size:10px}
+.user-form-grid input,.user-form-grid select{border:1px solid #e2e8f0;border-radius:8px;padding:9px 10px;font-size:12px;outline:none;transition:border-color .2s ease,box-shadow .2s ease}
+.user-form-grid input:focus,.user-form-grid select:focus{border-color:#fb923c;box-shadow:0 0 0 3px rgb(251 146 60 /.12)}
+.user-form-info{border:1px solid #e8f1ff;border-radius:8px;padding:10px;background:#f8fafc;color:#475569;font-size:11px;line-height:1.5}
+.user-form-save{width:100%;border:0;border-radius:8px;padding:10px;color:#fff;background:#f97316;font-size:12px;font-weight:800;cursor:pointer;transition:background .2s ease,transform .2s ease}
+.user-form-save:hover{background:#ea580c;transform:translateY(-1px)}
+.user-form-aside{border-left:1px solid #eef2f7;padding:16px;background:#f8fafc}
+.user-form-aside section{margin-bottom:14px}
+.user-form-aside h4{font-size:12px;font-weight:900;margin-bottom:8px}
+.user-form-active{display:inline-flex;border-radius:6px;padding:4px 10px;color:#15803d;background:#dcfce7;font-size:11px;font-weight:800}
+.user-form-aside small{display:block;margin-top:4px;color:#64748b;font-size:10px}
+.user-form-aside dl{display:grid;gap:6px}
+.user-form-aside dl>div{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid #eef2f7}
+.user-form-aside dt{color:#64748b;font-size:10px}
+.user-form-aside dd{font-size:11px;font-weight:700}
+
+.user-delete-modal{animation:fadeIn .2s ease both}
+.user-delete-dialog{position:relative;width:100%;max-width:440px;border:1px solid #e2e8f0;border-radius:16px;padding:28px;background:#fff;box-shadow:0 24px 60px rgb(15 23 42 /.18);animation:appModalIn .25s ease both;text-align:center}
+.user-delete-close{position:absolute;top:12px;right:12px;border:0;background:0;color:#94a3b8;font-size:22px;cursor:pointer}
+.user-delete-icon{display:grid;width:52px;height:52px;margin:0 auto 14px;place-items:center;border-radius:50%;color:#ef4444;background:#fee2e2;font-size:22px}
+.user-delete-dialog h3{font-size:18px;font-weight:900}
+.user-delete-dialog>p{margin-top:4px;color:#64748b;font-size:12px}
+.user-delete-person{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:16px;border:1px solid #e2e8f0;border-radius:10px;padding:12px;background:#f8fafc}
+.user-delete-person>i{display:grid;width:38px;height:38px;flex:none;place-items:center;border-radius:50%;color:#fff;background:#f97316;font-style:normal;font-weight:900;font-size:14px}
+.user-delete-person span{display:block;text-align:left}
+.user-delete-person b{display:block;font-size:13px;font-weight:800}
+.user-delete-person small{display:block;font-size:10px;color:#64748b}
+.user-delete-person em{display:block;margin-left:auto;border-radius:6px;padding:3px 7px;font-style:normal;font-size:9px;font-weight:800}
+.user-delete-warning{display:flex;align-items:flex-start;gap:8px;margin-top:14px;border:1px solid #fecaca;border-radius:10px;padding:12px;background:#fff7ed;text-align:left}
+.user-delete-warning b{display:grid;width:24px;height:24px;flex:none;place-items:center;border-radius:50%;color:#ef4444;background:#fee2e2;font-size:13px;font-weight:900}
+.user-delete-warning span{font-size:11px;color:#475569;line-height:1.5}
+.user-delete-dialog footer{display:flex;gap:8px;margin-top:18px}
+.user-delete-cancel{flex:1;border:1px solid #e2e8f0;border-radius:8px;padding:10px;color:#475569;background:#fff;font-size:12px;font-weight:800;cursor:pointer}
+.user-delete-confirm{flex:1;border:0;border-radius:8px;padding:10px;color:#fff;background:#ef4444;font-size:12px;font-weight:800;cursor:pointer;transition:background .2s ease}
+.user-delete-confirm:hover{background:#dc2626}
+
+.user-create-modal{animation:fadeIn .2s ease both}
+
+.user-management-empty{min-height:220px;display:grid;place-items:center;padding:28px;text-align:center;color:#64748b;background:linear-gradient(#fff,#fbfdff)}
+.user-management-empty h3{margin-top:6px;color:#0f172a;font-size:14px;font-weight:900}
+.user-management-empty p{margin:7px auto 12px;color:#64748b;font-size:12px}
+.user-management-empty a{display:inline-grid;min-height:34px;place-items:center;border:1px solid #dbe3ee;border-radius:7px;padding:0 12px;color:#334155;background:#fff;font-size:11px;font-weight:900}
+.user-management-empty a:last-child{color:#fff;background:#f15a24}
+
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes appModalIn{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
+
+@media(max-width:767px){
+  .users-management-header{flex-direction:column;align-items:flex-start}
+  .users-management-header button,.open-user-create{width:100%;text-align:center}
+  .user-management-kpis{display:flex;overflow:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+  .user-management-kpis::-webkit-scrollbar{display:none}
+  .user-management-kpi{min-width:160px;scroll-snap-align:start;flex:none}
+  .user-management-filter form{flex-direction:column;align-items:stretch}
+  .user-management-filter label{min-width:0;width:100%}
+  .user-management-filter select{width:100%}
+  .user-management-filter button,.user-management-filter a{width:100%;text-align:center}
+  .user-management-table table{font-size:14px}
+  .user-management-table th,.user-management-table td{padding:14px}
+  .user-role-badge,.user-status-badge{font-size:11px}
+  .user-form-layout{grid-template-columns:1fr!important}
+  .user-form-aside{border-left:0;border-top:1px solid #eef2f7}
+  .user-form-grid{grid-template-columns:1fr!important}
+  .user-delete-dialog{margin:16px}
+}

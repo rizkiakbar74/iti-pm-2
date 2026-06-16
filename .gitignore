@@ -1,0 +1,8 @@
+testsprite_tests/tmp/config.json
+uploads/
+referensi/
+*.sql
+.env
+node_modules/
+.DS_Store
+Thumbs.db

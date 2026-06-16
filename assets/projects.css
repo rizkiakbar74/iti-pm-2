@@ -1,0 +1,527 @@
+/* ============================================================
+   PROJECTS PAGE CSS
+   ============================================================ */
+
+/* --- Page Wrapper --- */
+.projects-page {
+  display: grid;
+  gap: 20px;
+}
+
+/* --- KPI Cards Animation --- */
+.project-kpi {
+  animation: projectKpiIn 0.4s ease both;
+  animation-delay: var(--project-delay, 0ms);
+}
+
+@keyframes projectKpiIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Progress Bar Animation --- */
+.project-progress {
+  transition: width 0.6s ease;
+}
+
+/* --- Filter Panel --- */
+.project-filter-panel {
+  transition: border-color 0.2s;
+}
+
+.project-filter-panel.is-active {
+  border-color: #f15a24;
+}
+
+/* --- Project Row Hover --- */
+.project-row {
+  transition: background-color 0.15s;
+}
+
+.project-row:hover {
+  background-color: #f8fafc;
+}
+
+/* --- Filter Chips --- */
+.project-filter-chip {
+  transition: background-color 0.15s;
+}
+
+.project-filter-chip:hover {
+  background-color: #e2e8f0;
+}
+
+/* --- Project Modal --- */
+.project-modal-panel {
+  position: relative;
+  max-height: 92vh;
+  width: 100%;
+  max-width: 56rem;
+  overflow-y: auto;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+/* --- Project Create Form --- */
+.project-create-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 1.5rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.project-create-header h3 {
+  font-size: 1.5rem;
+  font-weight: 900;
+}
+
+.project-create-header p {
+  font-size: 0.75rem;
+  color: #f15a24;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.project-create-header span {
+  font-size: 0.875rem;
+  color: #64748b;
+}
+
+.project-create-header > div:last-child {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.project-create-back {
+  padding: 0.5rem 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #475569;
+  background: #fff;
+  cursor: pointer;
+}
+
+.project-create-back:hover {
+  background: #f8fafc;
+}
+
+.project-create-save {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #fff;
+  background: #f15a24;
+  cursor: pointer;
+}
+
+.project-create-save:hover {
+  background: #d94a1a;
+}
+
+.project-create-layout {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+.project-create-main {
+  display: grid;
+  gap: 1rem;
+}
+
+.project-create-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  padding: 1.25rem;
+  background: #fff;
+}
+
+.project-create-card h4 {
+  font-size: 1rem;
+  font-weight: 900;
+  margin-bottom: 1rem;
+}
+
+.project-create-card label {
+  display: grid;
+  gap: 0.375rem;
+  margin-bottom: 1rem;
+}
+
+.project-create-card label span {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #334155;
+}
+
+.project-create-card label span b {
+  color: #dc2626;
+}
+
+.project-create-card input,
+.project-create-card textarea,
+.project-create-card select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.project-create-card input:focus,
+.project-create-card textarea:focus,
+.project-create-card select:focus {
+  outline: none;
+  border-color: #f15a24;
+  box-shadow: 0 0 0 3px rgba(241, 90, 36, 0.1);
+}
+
+.project-create-card small {
+  font-size: 0.75rem;
+  color: #94a3b8;
+}
+
+.project-create-error {
+  padding: 1rem;
+  margin: 1.5rem 1.5rem 0;
+  border: 1px solid #fecaca;
+  border-radius: 0.5rem;
+  background: #fef2f2;
+  color: #dc2626;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+/* --- Project Owner Field --- */
+.project-owner-field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  background: #f8fafc;
+  margin-bottom: 1rem;
+}
+
+.project-owner-field > span {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #64748b;
+}
+
+.project-owner-field > strong {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.project-owner-field > strong > i {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border-radius: 50%;
+  background: #ffedd5;
+  color: #ea580c;
+  font-style: normal;
+  font-weight: 900;
+  font-size: 0.75rem;
+}
+
+.project-owner-field > strong > span {
+  display: grid;
+  gap: 0.125rem;
+}
+
+.project-owner-field > strong > span b {
+  font-size: 0.875rem;
+  font-weight: 800;
+}
+
+.project-owner-field > strong > span small {
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.project-owner-field > strong > em {
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 700;
+  color: #16a34a;
+  background: #dcfce7;
+  padding: 0.125rem 0.5rem;
+  border-radius: 999px;
+}
+
+/* --- Project Member Section --- */
+.project-member-section {
+  margin-top: 1rem;
+}
+
+.project-member-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.project-member-heading p {
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.project-member-heading small {
+  font-size: 0.75rem;
+  color: #94a3b8;
+}
+
+.project-member-heading strong {
+  font-size: 0.875rem;
+  font-weight: 800;
+  color: #f15a24;
+}
+
+.project-member-validation {
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  background: #fef2f2;
+  color: #dc2626;
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.project-member-tools {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.project-member-tools > label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  padding: 0 0.75rem;
+}
+
+.project-member-tools > label > span {
+  color: #94a3b8;
+}
+
+.project-member-tools > label > input {
+  flex: 1;
+  min-width: 0;
+  min-height: 2.25rem;
+  border: 0;
+  outline: 0;
+  font-size: 0.875rem;
+}
+
+.project-member-tools > label > button {
+  padding: 0.375rem 0.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.375rem;
+  background: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.project-member-tools > select {
+  min-height: 2.25rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  padding: 0 2rem 0 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  appearance: none;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E") no-repeat right 8px center;
+}
+
+.project-member-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.project-member-tabs button {
+  padding: 0.375rem 0.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #475569;
+  background: #fff;
+  cursor: pointer;
+}
+
+.project-member-tabs button.is-active {
+  border-color: #f15a24;
+  color: #f15a24;
+  background: #fff7ed;
+}
+
+.project-member-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 0.5rem;
+  max-height: 300px;
+  overflow-y: auto;
+  padding: 0.25rem;
+}
+
+/* --- Project Create Aside --- */
+.project-create-aside {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+
+.project-create-tips > div {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.project-create-tips > div:last-child {
+  border-bottom: none;
+}
+
+.project-create-tips > div > i {
+  display: grid;
+  width: 1.75rem;
+  height: 1.75rem;
+  flex: none;
+  place-items: center;
+  border-radius: 50%;
+  background: #ffedd5;
+  color: #ea580c;
+  font-style: normal;
+  font-weight: 900;
+  font-size: 0.75rem;
+}
+
+.project-create-tips > div > p {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.project-create-tips > div > p > b {
+  font-size: 0.875rem;
+  font-weight: 800;
+}
+
+.project-create-tips > div > p > span {
+  font-size: 0.75rem;
+  color: #64748b;
+  line-height: 1.4;
+}
+
+/* --- Project Create Summary --- */
+.project-create-summary p {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.625rem 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.project-create-summary p:last-of-type {
+  border-bottom: none;
+}
+
+.project-create-summary p > span {
+  font-size: 0.875rem;
+  color: #64748b;
+}
+
+.project-create-summary p > b {
+  font-size: 0.875rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.project-create-summary footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem;
+  margin-top: 0.75rem;
+  border-radius: 0.5rem;
+  background: #f0fdf4;
+}
+
+.project-create-summary footer > span {
+  font-size: 0.875rem;
+  color: #16a34a;
+  font-weight: 700;
+}
+
+.project-create-summary footer > b {
+  font-size: 0.875rem;
+  font-weight: 800;
+  color: #16a34a;
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.project-create-summary footer > b > i {
+  display: inline-block;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: #16a34a;
+}
+
+/* --- Project Timeline Note --- */
+.project-timeline-note {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  margin-top: 0.75rem;
+}
+
+/* --- Action Buttons --- */
+.project-direct-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #475569;
+  text-decoration: none;
+  transition: all 0.15s;
+}
+
+.project-direct-actions a:hover {
+  border-color: #fed7aa;
+  background: #fff7ed;
+  color: #ea580c;
+}
+
+.project-direct-actions a span {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .project-direct-actions a span {
+    display: inline;
+  }
+}

@@ -1,0 +1,846 @@
+/* ============================================================
+   NOTIFICATION CENTER CSS
+   ============================================================ */
+
+/* --- Page Wrapper --- */
+.notification-center-page {
+  display: grid;
+  gap: 20px;
+}
+
+/* --- Header --- */
+.notification-center-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.notification-center-header p {
+  color: #f15a24;
+  font-size: 11px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.notification-center-header h2 {
+  margin: 4px 0 6px;
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+
+.notification-center-header span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.notification-center-header form button {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  border: none;
+  border-radius: 10px;
+  padding: 0 18px;
+  color: #fff;
+  background: #f15a24;
+  font-size: 13px;
+  font-weight: 900;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.notification-center-header form button:hover {
+  background: #d94a1a;
+}
+
+/* --- 3-Column Layout --- */
+.notification-center-layout {
+  display: grid;
+  grid-template-columns: 250px 1fr 340px;
+  gap: 16px;
+  align-items: start;
+}
+
+/* --- Filter Panel (Left) --- */
+.notification-filter-panel {
+  display: grid;
+  gap: 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 4px 14px #0f172a0a;
+  position: sticky;
+  top: 24px;
+}
+
+.notification-filter-panel h3 {
+  font-size: 15px;
+  font-weight: 900;
+  margin-bottom: 8px;
+}
+
+.notification-filter-panel nav {
+  display: grid;
+  gap: 2px;
+}
+
+.notification-filter-panel nav a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 10px;
+  padding: 10px 12px;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.15s;
+}
+
+.notification-filter-panel nav a:hover {
+  background: #f8fafc;
+}
+
+.notification-filter-panel nav a.active {
+  color: #f15a24;
+  background: #fff7ed;
+  font-weight: 800;
+}
+
+.notification-filter-panel nav a i {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  place-items: center;
+  border-radius: 8px;
+  font-style: normal;
+  font-size: 12px;
+  font-weight: 900;
+  flex: none;
+}
+
+/* Status filter icons */
+.notification-filter-panel nav a i.ion-all {
+  color: #f15a24;
+  background: #ffedd5;
+}
+
+.notification-filter-panel nav a i.ion-unread {
+  color: #2563eb;
+  background: #dbeafe;
+}
+
+.notification-filter-panel nav a i.ion-read {
+  color: #16a34a;
+  background: #dcfce7;
+}
+
+/* Type filter icons */
+.notification-filter-panel nav a i.ion-penting {
+  color: #dc2626;
+  background: #fee2e2;
+}
+
+.notification-filter-panel nav a i.ion-sistem {
+  color: #7c3aed;
+  background: #ede9fe;
+}
+
+.notification-filter-panel nav a i.ion-project {
+  color: #2563eb;
+  background: #dbeafe;
+}
+
+.notification-filter-panel nav a i.ion-task {
+  color: #16a34a;
+  background: #dcfce7;
+}
+
+.notification-filter-panel nav a i.ion-user {
+  color: #ea580c;
+  background: #ffedd5;
+}
+
+.notification-filter-panel nav a i.ion-lainnya {
+  color: #64748b;
+  background: #f1f5f9;
+}
+
+.notification-filter-panel nav a span {
+  flex: 1;
+  min-width: 0;
+}
+
+.notification-filter-panel nav a b {
+  display: grid;
+  min-width: 28px;
+  height: 22px;
+  place-items: center;
+  border-radius: 99px;
+  padding: 0 8px;
+  font-size: 11px;
+  font-weight: 900;
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.notification-filter-panel nav a.active b {
+  color: #f15a24;
+  background: #ffedd5;
+}
+
+/* Advanced Filter */
+.notification-advanced-filter {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+  padding-top: 16px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.notification-advanced-filter h3 {
+  font-size: 13px;
+  font-weight: 900;
+  margin-bottom: 4px;
+}
+
+.notification-advanced-filter form {
+  display: grid;
+  gap: 8px;
+}
+
+.notification-advanced-filter select {
+  width: 100%;
+  min-height: 38px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 0 12px;
+  background: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  color: #334155;
+  cursor: pointer;
+}
+
+.notification-advanced-filter a {
+  display: grid;
+  place-items: center;
+  min-height: 36px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  color: #475569;
+  background: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.15s;
+}
+
+.notification-advanced-filter a:hover {
+  background: #f8fafc;
+}
+
+.notification-advanced-filter form:last-child button {
+  width: 100%;
+  min-height: 36px;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 0 12px;
+  color: #dc2626;
+  background: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.notification-advanced-filter form:last-child button:hover {
+  background: #fef2f2;
+}
+
+/* --- Inbox Panel (Center) --- */
+.notification-inbox-panel {
+  display: grid;
+  gap: 0;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 14px #0f172a0a;
+  overflow: hidden;
+}
+
+.notification-inbox-panel > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.notification-inbox-panel > header h3 {
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.notification-inbox-panel > header span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+/* --- Notification List --- */
+.notification-list {
+  display: grid;
+  gap: 0;
+}
+
+.notification-list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 20px;
+  border-bottom: 1px solid #f1f5f9;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.15s;
+  position: relative;
+}
+
+.notification-list-item:hover {
+  background: #f8fafc;
+}
+
+.notification-list-item.selected {
+  border-left: 3px solid #f15a24;
+  background: #fff8f3;
+}
+
+.notification-list-item.unread {
+  background: #fefce8;
+}
+
+.notification-list-item.unread::after {
+  content: "";
+  position: absolute;
+  right: 16px;
+  top: 20px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2563eb;
+}
+
+/* Notification Icon (circle with letter) */
+.notification-list-item > i {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  place-items: center;
+  border-radius: 12px;
+  font-style: normal;
+  font-size: 16px;
+  font-weight: 900;
+}
+
+.notification-list-item > i.tone-green {
+  color: #16a34a;
+  background: #dcfce7;
+}
+
+.notification-list-item > i.tone-orange {
+  color: #ea580c;
+  background: #ffedd5;
+}
+
+.notification-list-item > i.tone-purple {
+  color: #7c3aed;
+  background: #ede9fe;
+}
+
+.notification-list-item > i.tone-blue {
+  color: #2563eb;
+  background: #dbeafe;
+}
+
+.notification-list-item > i.tone-red {
+  color: #dc2626;
+  background: #fee2e2;
+}
+
+.notification-list-item > i.tone-slate {
+  color: #64748b;
+  background: #f1f5f9;
+}
+
+/* Notification Content */
+.notification-list-item span {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 3px;
+}
+
+.notification-list-item span b {
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.notification-list-item span small {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.notification-list-item span em {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 700;
+}
+
+/* Notification tags */
+.notification-list-item .notif-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.notification-list-item .notif-tag.tag-project {
+  color: #1e40af;
+  background: #dbeafe;
+}
+
+.notification-list-item .notif-tag.tag-task {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.notification-list-item .notif-tag.tag-user {
+  color: #c2410c;
+  background: #ffedd5;
+}
+
+.notification-list-item .notif-tag.tag-report {
+  color: #7c3aed;
+  background: #ede9fe;
+}
+
+/* Notification Time */
+.notification-list-item time {
+  display: block;
+  flex: none;
+  width: auto;
+  text-align: right;
+  color: #94a3b8;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  margin-top: 2px;
+}
+
+/* --- Pagination --- */
+.notification-inbox-panel > footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.notification-inbox-panel > footer span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.notification-inbox-panel > footer nav {
+  display: flex;
+  gap: 4px;
+}
+
+.notification-inbox-panel > footer nav a {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #475569;
+  text-decoration: none;
+  transition: all 0.15s;
+}
+
+.notification-inbox-panel > footer nav a:hover {
+  background: #f1f5f9;
+}
+
+.notification-inbox-panel > footer nav a.active {
+  color: #fff;
+  background: #f15a24;
+}
+
+.notification-inbox-panel > footer b {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* --- Detail Panel (Right) --- */
+.notification-detail-panel {
+  display: grid;
+  gap: 0;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 14px #0f172a0a;
+  position: sticky;
+  top: 24px;
+  overflow: hidden;
+}
+
+.notification-detail-panel h3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 20px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.notification-detail-panel h3::after {
+  content: "\00d7";
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  color: #64748b;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.notification-detail-panel h3:hover::after {
+  background: #f1f5f9;
+  color: #334155;
+}
+
+/* Detail Icon */
+.notification-detail-icon {
+  display: grid;
+  width: 64px;
+  height: 64px;
+  margin: 24px auto 12px;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.notification-detail-icon.tone-green {
+  color: #16a34a;
+  background: #dcfce7;
+}
+
+.notification-detail-icon.tone-orange {
+  color: #ea580c;
+  background: #ffedd5;
+}
+
+.notification-detail-icon.tone-purple {
+  color: #7c3aed;
+  background: #ede9fe;
+}
+
+.notification-detail-icon.tone-blue {
+  color: #2563eb;
+  background: #dbeafe;
+}
+
+.notification-detail-icon.tone-red {
+  color: #dc2626;
+  background: #fee2e2;
+}
+
+.notification-detail-icon.tone-slate {
+  color: #64748b;
+  background: #f1f5f9;
+}
+
+/* Detail Type Badge */
+.notification-detail-type {
+  display: inline-flex;
+  margin: 0 auto;
+  padding: 4px 12px;
+  border-radius: 99px;
+  font-size: 11px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.notification-detail-type.tone-green {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.notification-detail-type.tone-orange {
+  color: #c2410c;
+  background: #ffedd5;
+}
+
+.notification-detail-type.tone-purple {
+  color: #7c3aed;
+  background: #ede9fe;
+}
+
+.notification-detail-type.tone-blue {
+  color: #1d4ed8;
+  background: #dbeafe;
+}
+
+.notification-detail-type.tone-red {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.notification-detail-type.tone-slate {
+  color: #475569;
+  background: #f1f5f9;
+}
+
+/* Detail Title */
+.notification-detail-panel h4 {
+  padding: 14px 20px 0;
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* Detail Metadata */
+.notification-detail-panel dl {
+  display: grid;
+  gap: 0;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.notification-detail-panel dl > div {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #f1f5f9;
+  gap: 12px;
+}
+
+.notification-detail-panel dl > div:last-child {
+  border-bottom: none;
+}
+
+.notification-detail-panel dl dt {
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 700;
+  flex: none;
+}
+
+.notification-detail-panel dl dd {
+  font-size: 13px;
+  font-weight: 600;
+  text-align: right;
+  min-width: 0;
+}
+
+.notification-detail-panel dl dd a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.notification-detail-panel dl dd a:hover {
+  text-decoration: underline;
+}
+
+/* Message Section */
+.notification-message {
+  padding: 16px 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.notification-message b {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 12px;
+  font-weight: 900;
+  color: #475569;
+}
+
+.notification-message p {
+  color: #334155;
+  font-size: 13px;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+/* Detail Actions */
+.notification-detail-actions {
+  display: grid;
+  gap: 8px;
+  padding: 16px 20px 20px;
+}
+
+.notification-detail-actions form {
+  display: grid;
+}
+
+.notification-detail-actions button,
+.notification-detail-actions a {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 0 16px;
+  background: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  color: #334155;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.notification-detail-actions button:hover,
+.notification-detail-actions a:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+.notification-detail-actions button.primary,
+.notification-detail-actions .btn-primary {
+  color: #fff;
+  background: #f15a24;
+  border-color: #f15a24;
+}
+
+.notification-detail-actions button.primary:hover,
+.notification-detail-actions .btn-primary:hover {
+  background: #d94a1a;
+  border-color: #d94a1a;
+}
+
+.notification-detail-actions .btn-delete {
+  color: #dc2626;
+  border-color: #fecaca;
+}
+
+.notification-detail-actions .btn-delete:hover {
+  background: #fef2f2;
+}
+
+/* --- Empty State --- */
+.notification-empty {
+  display: grid;
+  min-height: 280px;
+  place-items: center;
+  padding: 40px;
+  text-align: center;
+}
+
+.notification-empty::before {
+  content: "\2315";
+  font-size: 48px;
+  color: #cbd5e1;
+  margin-bottom: 12px;
+}
+
+.notification-empty h3 {
+  font-size: 18px;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+.notification-empty p {
+  margin-top: 6px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.notification-empty a {
+  display: inline-grid;
+  min-height: 36px;
+  margin-top: 12px;
+  place-items: center;
+  border: 1px solid #dbe3ee;
+  border-radius: 8px;
+  padding: 0 16px;
+  color: #334155;
+  background: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: all 0.15s;
+}
+
+.notification-empty a:hover {
+  background: #f8fafc;
+}
+
+/* --- Dari (Sender) --- */
+.notification-sender {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+}
+
+.notification-sender-avatar {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  flex: none;
+  place-items: center;
+  border-radius: 50%;
+  color: #fff;
+  background: #0b1b39;
+  font-size: 14px;
+  font-weight: 900;
+}
+
+.notification-sender-info {
+  display: grid;
+  gap: 1px;
+}
+
+.notification-sender-info b {
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.notification-sender-info small {
+  color: #64748b;
+  font-size: 11px;
+}
